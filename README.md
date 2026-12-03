@@ -262,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/Lordwhis/LeetCode-Solution/tree/master/0994-rotting-oranges) |
 | [1096-brace-expansion-ii](https://github.com/Lordwhis/LeetCode-Solution/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Lordwhis/LeetCode-Solution/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Lordwhis/LeetCode-Solution/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/Lordwhis/LeetCode-Solution/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Lordwhis/LeetCode-Solution/tree/master/1267-count-servers-that-communicate) |
 | [2858-minimum-edge-reversals-so-every-node-is-reachable](https://github.com/Lordwhis/LeetCode-Solution/tree/master/2858-minimum-edge-reversals-so-every-node-is-reachable) |
@@ -464,6 +465,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Lordwhis/LeetCode-Solution/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/Lordwhis/LeetCode-Solution/tree/master/0207-course-schedule) |
 | [1202-smallest-string-with-swaps](https://github.com/Lordwhis/LeetCode-Solution/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Lordwhis/LeetCode-Solution/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/Lordwhis/LeetCode-Solution/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Lordwhis/LeetCode-Solution/tree/master/1267-count-servers-that-communicate) |
 | [1339-maximum-product-of-splitted-binary-tree](https://github.com/Lordwhis/LeetCode-Solution/tree/master/1339-maximum-product-of-splitted-binary-tree) |
@@ -646,16 +648,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Lordwhis/LeetCode-Solution/tree/master/0207-course-schedule) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Lordwhis/LeetCode-Solution/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2858-minimum-edge-reversals-so-every-node-is-reachable](https://github.com/Lordwhis/LeetCode-Solution/tree/master/2858-minimum-edge-reversals-so-every-node-is-reachable) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Lordwhis/LeetCode-Solution/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Topological Sort
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Lordwhis/LeetCode-Solution/tree/master/0207-course-schedule) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Lordwhis/LeetCode-Solution/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Lordwhis/LeetCode-Solution/tree/master/0207-course-schedule) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Lordwhis/LeetCode-Solution/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Stack
 |  |
 | ------- |
