@@ -712,6 +712,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0207-course-schedule](https://github.com/Lordwhis/LeetCode-Solution/tree/master/0207-course-schedule) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Lordwhis/LeetCode-Solution/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1791-find-center-of-star-graph](https://github.com/Lordwhis/LeetCode-Solution/tree/master/1791-find-center-of-star-graph) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Lordwhis/LeetCode-Solution/tree/master/2097-valid-arrangement-of-pairs) |
 | [2858-minimum-edge-reversals-so-every-node-is-reachable](https://github.com/Lordwhis/LeetCode-Solution/tree/master/2858-minimum-edge-reversals-so-every-node-is-reachable) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Lordwhis/LeetCode-Solution/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
