@@ -6,12 +6,13 @@ class Solution:
         for i in s:
 
             if i.isdigit():
+                digit = int(i)
 
-                if int(i) > int(f_maxi):
+                if digit > f_maxi:
                     s_maxi = f_maxi
-                    f_maxi = i
+                    f_maxi = digit
                 
-                elif int(i) > int(s_maxi) and int(i) != int(f_maxi):
-                    s_maxi = int(i)
+                elif digit > s_maxi and digit != f_maxi:
+                    s_maxi = digit
         
-        return int(s_maxi)
+        return s_maxi
